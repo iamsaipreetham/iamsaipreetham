@@ -3,9 +3,9 @@
 **AI systems engineer.** I build multi-tenant RAG, knowledge graphs on Neo4j, and voice agents that control real devices, and I serve open-source LLMs. I'm also learning Rust in public until I can build a transformer with it. Based in Hyderabad, India.
 
 <p>
-<a href="https://www.linkedin.com/in/saipreethamnoman"><img src="assets/button-linkedin.svg" alt="LinkedIn" height="56"></a>
-<a href="https://www.instagram.com/quant.kid"><img src="assets/button-instagram.svg" alt="Instagram @quant.kid" height="56"></a>
-<a href="https://sai-preetham.vercel.app/"><img src="assets/button-portfolio.svg" alt="Portfolio" height="56"></a>
+<a href="https://www.linkedin.com/in/saipreethamnoman"><img src="assets/b-linkedin.svg" alt="LinkedIn" height="36"></a>
+<a href="https://www.instagram.com/quant.kid"><img src="assets/b-instagram.svg" alt="Instagram @quant.kid" height="36"></a>
+<a href="https://sai-preetham.vercel.app/"><img src="assets/b-portfolio.svg" alt="Portfolio" height="36"></a>
 </p>
 
 ## What I know

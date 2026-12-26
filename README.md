@@ -2,9 +2,11 @@
 
 **AI systems engineer.** I build multi-tenant RAG, knowledge graphs on Neo4j, and voice agents that control real devices, and I serve open-source LLMs. I'm also learning Rust in public until I can build a transformer with it. Based in Hyderabad, India.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sai_Preetham-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/saipreethamnoman)
-[![Instagram](https://img.shields.io/badge/Instagram-@quant.kid-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/quant.kid)
-[![Portfolio](https://img.shields.io/badge/Portfolio-sai--preetham-1c1411?style=for-the-badge)](https://sai-preetham.vercel.app/)
+<p>
+<a href="https://www.linkedin.com/in/saipreethamnoman"><img src="assets/linkedin.svg" alt="LinkedIn" height="56"></a>
+<a href="https://www.instagram.com/quant.kid"><img src="assets/instagram.svg" alt="Instagram @quant.kid" height="56"></a>
+<a href="https://sai-preetham.vercel.app/"><img src="assets/portfolio.svg" alt="Portfolio" height="56"></a>
+</p>
 
 ## What I know
 
@@ -24,8 +26,8 @@
 
 | Project | What it does | |
 |---|---|---|
-| [**Line**](https://github.com/PHANTOMTONYT/line) | Open-source voice agent for your Windows PC and Android phone. Say "Hey Line, open YouTube, GitHub and Maps" and it happens. [Website](https://phantomtonyt.github.io/line/) | ![Stars](https://img.shields.io/github/stars/PHANTOMTONYT/line?style=flat&color=ff7a45) |
-| [**motion-design-skills**](https://github.com/PHANTOMTONYT/motion-design-skills) | Five animation styles as Claude skills. Describe an idea, get an MP4. | ![Stars](https://img.shields.io/github/stars/PHANTOMTONYT/motion-design-skills?style=flat&color=f5c04a) |
+| [**Line**](https://github.com/iamsaipreetham/line) | Open-source voice agent for your Windows PC and Android phone. Say "Hey Line, open YouTube, GitHub and Maps" and it happens. [Website](https://iamsaipreetham.github.io/line/) | ![Stars](https://img.shields.io/github/stars/iamsaipreetham/line?style=flat&color=ff7a45) |
+| [**motion-design-skills**](https://github.com/iamsaipreetham/motion-design-skills) | Five animation styles as Claude skills. Describe an idea, get an MP4. | ![Stars](https://img.shields.io/github/stars/iamsaipreetham/motion-design-skills?style=flat&color=f5c04a) |
 
 ## Learning in public
 
